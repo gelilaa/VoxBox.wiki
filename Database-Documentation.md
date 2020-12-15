@@ -1,1 +1,0 @@
-We are using SQLite? as our DBMS
