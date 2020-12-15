@@ -1,13 +1,13 @@
-week-1
 
-# week-1 discussion points
+
+# Week-1-meeting-1 discussion points
 [issue](https://github.com/gelilaa/VoxBox/issues/3)
 
 1. User stories: discuss the user- stories that we have till now and select a collective and finale user story. DONE !
 2. Wireframes: create a wireframe(at least a sample) and discuss over it..(we will be using Figma); will be done by @adekimpianna 
 
 > ## conclusion
- on week-1-meeting-1 
+ 
    we have discussed in depth what the user story should be and categorized the stories in three major groups: must haves , should haves and could haves.
    
    
