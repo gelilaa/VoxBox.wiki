@@ -32,5 +32,10 @@ As a user I should have an option to change my profile information:
 
 ## Volunteering Page/ Section
 
+## Reading Resources
+
+* [Epics](https://www.romanpichler.com/blog/personas-epics-user-stories/)
+* [User stories](https://www.romanpichler.com/blog/10-tips-writing-good-user-stories/)
+* [Agile](https://www.mountaingoatsoftware.com/agile/user-stories)
 
 
