@@ -1,0 +1,1 @@
+[Lucidchart](https://www.lucidchart.com)Entity-Relation type of diagram where you can design datamodels 
