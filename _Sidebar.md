@@ -1,0 +1,1 @@
+[Communication Plan](https://github.com/gelilaa/VoxBox/wiki/Communication-Plan)
