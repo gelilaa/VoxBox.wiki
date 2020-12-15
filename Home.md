@@ -1,1 +1,3 @@
-VoxBox
+# Welcome to VoxBox, the Volunteers xChange Box
+
+....
