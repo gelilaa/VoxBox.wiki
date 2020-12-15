@@ -1,1 +1,2 @@
-[Communication Plan](https://github.com/gelilaa/VoxBox/wiki/Communication-Plan)
+[Communication Plan](https://github.com/gelilaa/VoxBox/wiki/Communication-Plan)  
+[Roles](https://github.com/gelilaa/VoxBox/wiki/Roles)
