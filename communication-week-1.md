@@ -14,4 +14,17 @@
    
    And also we have discussed that by tomorrow we should have at least a sample wireframe that would help us envision the project.
    All contributors had attended the meeting and we have scheduled  a meeting for 16 DEC 2020 At 12:00 noon 
+
+
+# Week-1-meeting-2 discussion points 
+[issue](https://github.com/gelilaa/VoxBox/issues/11)
+
+Please add a specific topic you want to discuss about with the group.... 
+
+1. Wireframes:
+2. Database:
+
+> ## conclusion 
+
+
    
