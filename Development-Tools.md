@@ -11,7 +11,7 @@
 
 ### Front-end
 
-- React, …
+- React, Redux
 
 [discussion issue](https://github.com/gelilaa/VoxBox/issues/5)
 ### Back-end
