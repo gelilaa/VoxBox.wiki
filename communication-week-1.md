@@ -24,6 +24,7 @@ Please add a specific topic you want to discuss about with the group....
 1. Wireframes:
 2. Database:
 3. Epics: 
+4. Session and Cookies
 
 > ## conclusion 
 
