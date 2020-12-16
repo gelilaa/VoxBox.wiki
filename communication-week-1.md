@@ -28,5 +28,18 @@ Please add a specific topic you want to discuss about with the group....
 
 > ## conclusion 
 
+On today's meeting we have discussed over the top topics that are mentioned above.
 
-   
+1. Wireframes: As a start point we believe that we have a concrete base wireframe. we have given back some feed back to UX/UI (yana) what needed to be added more and can be corrected. 
+we have also came up with two new user-stories 
+     - Every new post (card) should come up on top
+     - Every new post (card) should have a time stamp
+     - The website should remember my password..
+2. Databases: we have discussed if we want to use  NoSQL databases (mongoDB) or SQL databases (MySQL). we have decided to use MySQL finally. 
+
+3. Epics: This discussion point is a bit baffling to all of us.we will be discussing it tonight with Dirk. In the mean time UX/UI (Gelila) will try to continue with the analysis... 
+
+4. Session and Cookies: from user stand point we believed it will be a good idea to have a web-site that will remember the users password if the user didn't log out but left the site. On that note we will be implementing a "login with cookies 🍪 " 
+
+At this moment besides the Feed-back meeting on 16 Dec 2020, there is no planed meetings for the upcoming days 
+
