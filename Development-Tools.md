@@ -11,9 +11,9 @@
 
 ### Front-end
 
-- React, Redux
+- Front-end Library: React, Redux
 
-Front-end UI Framework: Material UI
+- Front-end UI Framework: Material UI
 
 [discussion issue](https://github.com/gelilaa/VoxBox/issues/5)
 ### Back-end
