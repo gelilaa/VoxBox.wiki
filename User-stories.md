@@ -9,7 +9,7 @@ This epic represents all of the user stories that are related to the homepage.
 
 - As a visitor I can see the website&#39;s logo that can be used as a home button
   - This story is considered done when there is a link on the logo that will redirect me to the homepage wherever I am on the website.
-- As a visitor I can see beautiful and heart warming images
+- As a visitor I can see beautiful and heart warming-images
   - The story is considered done when I can see very well positioned pictures on the site
 - As a visitor I would like to know a little bit about the firm
   - The story is considered done when I can see that there is an explanation about who VoxBox is and what they stand for.
