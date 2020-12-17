@@ -13,6 +13,8 @@
 
 - React, Redux
 
+Front-end UI Framework: Material UI
+
 [discussion issue](https://github.com/gelilaa/VoxBox/issues/5)
 ### Back-end
 - Node.js=> is a JavaScript runtime built on Chrome's V8 JavaScript engine [documentation](https://nodejs.org/en/docs/guides/getting-started-guide/)
