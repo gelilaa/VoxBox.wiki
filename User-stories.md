@@ -1,56 +1,32 @@
-# user-stories 
-[issue](https://github.com/gelilaa/VoxBox/issues/2)
+# Homepage
+This epic represents all of the user stories that are related to the homepage.
 
-As discussed on the issue and on zoom, here are the finial user-stories....
 
-## Must-Haves
+- As a visitor of the home page I can click on the registrations button to get to the registration page.
+  - The story is considered done when there is a fully functional registration button that will redirect me to registration page.
+- As a registered user I can click on the sign in button which is to get to sign-in page
+  - The story is considered done when there is a fully functional sign in button that will redirect me to sign-in page.
 
-> these are necessary for basic usability
+- As a visitor I can see the website&#39;s logo that can be used as a home button
+  - This story is considered done when there is a link on the logo that will redirect me to the homepage wherever I am on the website.
+- As a visitor I can see beautiful and heart warming images
+  - The story is considered done when I can see very well positioned pictures on the site
+- As a visitor I would like to know a little bit about the firm
+  - The story is considered done when I can see that there is an explanation about who VoxBox is and what they are doing.
+- As a visitor I can see a contact address of the firm
+  - The story is considered done when there is a contact address in the footer of the page(if we opt for a &#39;contact us &#39;button it is considered done when I&#39;m redirected to the contact form page)
 
-- As a user I want to be able to sign in and sign up
-- As a user, I want to make a post so that I can inform people that I need to help.
-- As a user, I want to change or delete my post so that I can be sure of the content of my post is accurate.
-- As a user, I can leave comments below to any post so that we can communicate with each other.
-- As a user, I don't want anyone to be able to delete and change my post so that I can make sure my post is always there.
-- As a user, I want to sign-out from the application so that I can be sure that I am not online.
-- As a user, I want to have a profile so where I can explain about my self and people can know and trust me.
+# Registration
 
-  > profile ....( tell us about your self)
+This epic represents all of the user stories that are related to creating an account in order to fully use the application.
 
-- As a user I want to be able to give likes or stars to the volunteers who helped me, which may motivate volunteers to be more eager to help.
+- I am directed to authenticate and/or register when clicking the register button.
+  - The story is considered done when a form Content is visible once a register button is clicked for authentication and/or registration
+- As a visitor I have to enter my registration data to be register to the service.
+  - This story is considered done when the following information is inserted during registration
+    - Email (mandatory)
+    - Password (mandatory)
+    - Username (mandatory)
+- As a visitor I will be redirected to news-feed page when i clicked the submit button
+   - This story is considered down when there is a fully functional submit button that will collect my information and apply it to my user profile.
 
-- As a user, I should be able to arrive at the landing page
-
-- As a user I should see a link with an option to recover a lost password in-case I forgot my password
-
-## Should-Haves
-
-> these will complete the user experience, but are not necessary
-
-- As a user, I want to leave comment or review for the volunteer that helped me, so that can be useful for other users in the future.
-
-  > review, rating .....
-
-- As a user I want to see a list or a total number of volunteer activities I have completed so people can trust me better.
-
-- As a user I want to see which helps that have agreed volunteers already and which ones are not so that I can easily search for helps that still need my help.
-
-  > a solved button for a card which only be accessed by the user who post the card..
-
-- As a user I want to see a list of the most active volunteers
-- As a user I want to be able to upload photos about my problem to be able better explain it
-
-## Could-Haves
-
-> would be really cool ... if there's time
-
-- As a user I want to see a list of help I ask so I can track my help requests easily because I may need helps for two different things.
-
-- As a user, I want to be able to use my google or Facebook account to sign up
-
-- As a user I want to be able to organize help events, to help people who do not have access to the internet or do not know how to use it (for elders mostly), or form teams for tasks that need more than one people.
-  > to create a Group ....
-- As a user I want to be able to see upcoming help events and info about the event (where and when, to whom, what kind of tools or expertise they need, etc.)
-  nice to have
-  > related to creating a group
-- As a user, I want to be able to list, filter and sort all help requests by proximity(Geo-location) after logging in.
