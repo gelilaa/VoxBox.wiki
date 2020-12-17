@@ -5,5 +5,5 @@
 [Development Tools](https://github.com/gelilaa/VoxBox/wiki/Development-Tools)          
 [Feed-Back](https://github.com/gelilaa/VoxBox/wiki/Feed-back)           
 [Communication week-1](https://github.com/gelilaa/VoxBox/wiki/communication-week-1)          
-[WireFrame](https://github.com/gelilaa/VoxBox/wiki/WireFrame)
+[WireFrame](https://github.com/gelilaa/VoxBox/wiki/WireFrame)  
 [DbSchema](https://github.com/gelilaa/VoxBox/issues/8#issuecomment-747390496)
