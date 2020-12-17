@@ -28,5 +28,5 @@ This epic represents all of the user stories that are related to creating an acc
     - Password (mandatory)
     - Username (mandatory)
 - As a visitor I will be redirected to news-feed page when i clicked the submit button
-   - This story is considered down when there is a fully functional submit button that will collect my information and apply it to my user profile.
+   - This story is considered done when there is a fully functional submit button that will collect my information and apply it to my user profile.
 
