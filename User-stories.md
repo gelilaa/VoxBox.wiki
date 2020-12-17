@@ -12,7 +12,7 @@ This epic represents all of the user stories that are related to the homepage.
 - As a visitor I can see beautiful and heart warming images
   - The story is considered done when I can see very well positioned pictures on the site
 - As a visitor I would like to know a little bit about the firm
-  - The story is considered done when I can see that there is an explanation about who VoxBox is and what they are doing.
+  - The story is considered done when I can see that there is an explanation about who VoxBox is and what they stand for.
 - As a visitor I can see a contact address of the firm
   - The story is considered done when there is a contact address in the footer of the page(if we opt for a &#39;contact us &#39;button it is considered done when I&#39;m redirected to the contact form page)
 
