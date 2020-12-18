@@ -8,6 +8,13 @@
 
 * [News-feed](#News-Feed)
 * [Profile-page](#Profile-page)
+* [Ask Help-&-Volunteer](#Ask-Help-&-Volunteer)   
+     * [Post](#Post)   
+     * [Comment](#Comment)
+     * [React](#React)
+     *[Review](#Review)
+
+
 
 
 
@@ -105,12 +112,34 @@ This epic refers to how a certain user can utilize the platform to build a profi
               * Location (mandatory)   
               * About me (mandatory)     
  
-> * * Update profile (nice to have)  
-> * * Upload a picture(nice to have)
+>  * Update profile (nice to have)  
+>  * Upload a picture(nice to have)
 
 - As a profile owner, I can see the posts that I created under my profile information   
        * The story is considered done when all the posts that are created by me can be displayed In my profile page  
 - As a profile owner, I can see any reviews that are written by users under my profile   
-       * The story is considered done when all reviews that are written for me under my  page can be seen and displayed 
+      *  The story is considered done when all reviews that are written for me under my  page can be seen and displayed    
+
+# Ask-Help-&-Volunteer
+This epic represents all of the user stories that are related to the user can utilize to ask for help or volunteering.     
+
+## Post 
+- As a profile owner, when I can click ‘create new request’, I will be redirected to a page and asked to give other users more information about the post so they can have a complete information on what kind of help I’m asking.
+    - The story is considered done where the following information is inserted for posting help.       
+          - Title of your help (mandatory)    
+          - Location (mandatory)    
+          - Description (mandatory)    
+
+
+## Comment
+- As a user, I can comment on the posts of another user or my own
+    - The story is considered done when I can leave a comment under each post that is on the platform.
+
+## React
+- As a user, I can show that I’m interested to help by leaving an emoji 
+     - The story is considered done when I can add a hand emoji  by clicking on the bottom right corner of the post that I’m interested at participating 
+## Review 
+- As a user, I can write a review on the other user’s profile page to express my gratitude about their help.
+    - The story is considered done when I can successfully display my a review about the user on their page 
 
 
