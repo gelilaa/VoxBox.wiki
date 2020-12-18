@@ -11,9 +11,12 @@
 
 ### Front-end
 
-- Front-end Library: React, Redux
+- Front-end Library:
+* [React](https://reactjs.org) 
+* [Context](https://www.digitalocean.com/community/tutorials/how-to-share-state-across-react-components-with-context)
 
-- Front-end UI Framework: Material UI
+- Front-end UI Framework:
+* [Material UI](https://material-ui.com)
 
 [discussion issue](https://github.com/gelilaa/VoxBox/issues/5)
 ### Back-end
