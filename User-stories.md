@@ -1,3 +1,17 @@
+# Table of content
+*  [Homepage](#Homepage)
+* [Registration](#Registration)
+* [Security](#Security)   
+    * [Log-in](#Log-in)
+    * [Password](#Password)
+    * [Log-out](#Log-out)
+
+
+
+
+
+
+
 # Homepage
 This epic represents all of the user stories that are related to the homepage.
 
@@ -29,4 +43,36 @@ This epic represents all of the user stories that are related to creating an acc
     - Username (mandatory)
 - As a visitor I will be redirected to news-feed page when i clicked the submit button
    - This story is considered done when there is a fully functional submit button that will collect my information and apply it to my user profile.
+
+# Security
+
+## Log-in
+
+- As a registered user I want to be able to log in using my credentials
+
+  - The story is considered done given that I am a registered user and logged out, if I go to the log in page and enter my username and password and click on Log in, then the data associated to my user should be accessible.
+  
+- As a User, I want to be prevented from logging with incorrect credentials
+  - The story is considered done when I receive an error message by providing an incorrect username or password.
+
+## Password
+This epic represents all of the user stories that are related to creating  a password to for authentication or using a password for logging in.
+* As a user, I can see my password is encrypted and hidden
+     * The story is considered done when I can see my password as bulleted dotes in the password input .
+
+- As a user, I can recover my password if I&#39;ve forgotten it
+
+  - The story is considered done when after clicking on &quot;Forgot password&quot;, I will be redirected to another page to enter my email address receive an email with my password.
+- As a user , I can see the decrypted version of my password
+    - The story is considered done when I can see what I wrote in the password input 
+- As a user I want the website to remember my password if I didn’t log out last session
+
+    - The story is considered done when I  can see my profile without logging-in but also not logging-out in the previous visit
+
+## Log-out
+- As a user, I want to logout from the system at any time.
+    - The story is considered done when I can logout of the application by clicking the logout button and redirected to the home page.
+
+
+
 
