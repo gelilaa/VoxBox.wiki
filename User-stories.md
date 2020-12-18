@@ -6,6 +6,9 @@
     * [Password](#Password)
     * [Log-out](#Log-out)
 
+* [News-feed](#News-Feed)
+* [Profile-page](#Profile-page)
+
 
 
 
@@ -22,7 +25,7 @@ This epic represents all of the user stories that are related to the homepage.
   - The story is considered done when there is a fully functional sign in button that will redirect me to sign-in page.
 
 - As a visitor I can see the website&#39;s logo that can be used as a home button
-  - This story is considered done when there is a link on the logo that will redirect me to the homepage wherever I am on the website.
+  - This story is considered done when there is a link on the logo that will redirect me to the homepage from wherever page I am on right now.
 - As a visitor I can see beautiful and heart warming-images
   - The story is considered done when I can see very well positioned pictures on the site
 - As a visitor I would like to know a little bit about the firm
@@ -73,6 +76,39 @@ This epic represents all of the user stories that are related to creating  a pas
 - As a user, I want to logout from the system at any time.
     - The story is considered done when I can logout of the application by clicking the logout button and redirected to the home page.
 
+# News-Feed
+This epic represents all of the user stories that are related to the news-feed of the platform 
+- As a user , I can see the other users posts and interaction with each other.
+     - The story is considered done when all the  contents(cards) shows up in my feed
+- As a user, I can filter my feed to quickly find the desired content
+     - The story is considered done when I can filter by location using the search button on the top of the site.
+- As a user, I can see the newest post in the top of all posts
+     - The story is considered done when I can see the newest date post is positioned and displayed on the top of all posts
+- As a user , I can see the date of each posts
+     - The story is considered done when I can see the date of the post inside every card of posts
+- As a user, I can see the name of the who post what
+   - The story is considered done when I can see the name and avatar(picture) of the post publisher 
+- As a user, I can see what kind of help is being asked on each post     
+      - The story is considered done when I can see on the header of the post a headline of the help needed
+- As a user, I can see the description of the help needed by clicking ‘see more’
+     - The story is considered done when I can be redirected to a page where I can read the full detail of the help needed.
+- As a user,  I can see the profile of the user by clicking the avatar(picture) of the user
+    - The story is considered done when I can be redirected to a user profile page by clicking the user's Avatar(picture)
 
+# Profile-page
+This epic refers to how a certain user can utilize the platform to build a profile for themselves 
+- As a new registered user, I am able to create a profile for my self by going to my profile page
+    - The story is considered done when the following information is inserted during the construction of profile page     
+              * Username(mandatory)   
+              * Location (mandatory)   
+              * About me (mandatory)     
+ 
+> * * Update profile (nice to have)  
+> * * Upload a picture(nice to have)
+
+- As a profile owner, I can see the posts that I created under my profile information   
+       * The story is considered done when all the posts that are created by me can be displayed In my profile page  
+- As a profile owner, I can see any reviews that are written by users under my profile   
+       * The story is considered done when all reviews that are written for me under my  page can be seen and displayed 
 
 
