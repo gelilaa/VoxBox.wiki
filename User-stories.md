@@ -94,6 +94,8 @@ This epic represents all of the user stories that are related to the news-feed o
      - The story is considered done when I can be redirected to a page where I can read the full detail of the help needed.
 - As a user,  I can see the profile of the user by clicking the avatar(picture) of the user
     - The story is considered done when I can be redirected to a user profile page by clicking the user's Avatar(picture)
+- As a user, I can see the location of the user
+    - The story is considered done when I can see the user’s location
 
 # Profile-page
 This epic refers to how a certain user can utilize the platform to build a profile for themselves 
