@@ -135,7 +135,7 @@ This epic represents all of the user stories that are related to the user can ut
 - As a user, I can comment on the posts of another user or my own
     - The story is considered done when I can leave a comment under each post that is on the platform.
 
-## React
+## Reaction 
 - As a user, I can show that I’m interested to help by leaving an emoji 
      - The story is considered done when I can add a hand emoji  by clicking on the bottom right corner of the post that I’m interested at participating 
 ## Review 
