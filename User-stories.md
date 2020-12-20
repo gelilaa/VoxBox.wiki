@@ -71,7 +71,7 @@ This epic represents all of the user stories that are related to creating an acc
 
 ## Log-in
 
-- As a registered user I want to be able to log in using my credentials
+- As a registered user I want to be able to log in using my credentials  1
 
   - The story is considered done given that I am a registered user and logged out, if I go to the log in page and enter my username and password and click on Log in, then the data associated to my user should be accessible.
 
@@ -79,12 +79,12 @@ This epic represents all of the user stories that are related to creating an acc
 > Back-end
   
 - As a User, I want to be prevented from logging in with incorrect credentials
-  - The story is considered done when I receive an error message by providing an incorrect username or password.
+  - The story is considered done when I receive an error message by providing an incorrect username or password.2
 
 > Front-end    
 > Back-end
 
-## Password
+## Password  fe3
 This epic represents all of the user stories that are related to creating  a password to for authentication or using a password for logging in.
 * As a user, I can see my password is encrypted and hidden
      * The story is considered done when I can see my password as bulleted dotes in the password input .
