@@ -38,13 +38,13 @@ registration button that will redirect me to registration page.
 > Front-end
 - As a visitor I can see beautiful and heart warming-images
   - The story is considered done when I can see very well positioned pictures on the site
-- Front-end
+> Front-end
 - As a visitor I would like to know a little bit about the firm
   - The story is considered done when I can see that there is an explanation about who VoxBox is and what they stand for.
--Front-end
+> Front-end
 - As a visitor I can see a contact address of the firm
   - The story is considered done when there is a contact address in the footer of the page(if we opt for a &#39;contact us &#39;button it is considered done when I&#39;m redirected to the contact form page)
--Front-end
+ > Front-end
 # Registration
 
 This epic represents all of the user stories that are related to creating an account in order to fully use the application.
@@ -52,7 +52,7 @@ This epic represents all of the user stories that are related to creating an acc
 - I am directed to authenticate and/or register when clicking the register button.
   - The story is considered done when a form Content is visible once a register button is clicked for authentication and/or registration
 
--Front-end
+> Front-end
 
 - As a visitor I have to enter my registration data to be register to the service.
   - This story is considered done when the following information is inserted during registration
