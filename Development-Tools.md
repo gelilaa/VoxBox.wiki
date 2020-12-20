@@ -1,6 +1,6 @@
 ### Dev-Ops
 
-- .....
+- Deployment ...
 
 
 [discussion issue](https://github.com/gelilaa/VoxBox/issues/7)
