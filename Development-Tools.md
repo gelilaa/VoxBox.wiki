@@ -8,8 +8,8 @@
 ### UI/UX
 
 - [Figma](https://www.figma.com/)
-- [Responsive Design](https://designcode.io/figma-handbook-responsive-design
-https://help.figma.com/hc/en-us/articles/360040451373-Create-dynamic-designs-with-Auto-Layout)
+- [Responsive Design](https://designcode.io/figma-handbook-responsive-design)
+- [Auto Layout](https://help.figma.com/hc/en-us/articles/360040451373-Create-dynamic-designs-with-Auto-Layout)
 
 ### Front-end
 
