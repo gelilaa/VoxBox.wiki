@@ -7,4 +7,5 @@
 [Communication week-1](https://github.com/gelilaa/VoxBox/wiki/communication-week-1)          
 [WireFrame](https://github.com/gelilaa/VoxBox/wiki/WireFrame)  
 [DbSchema](https://github.com/gelilaa/VoxBox/issues/8#issuecomment-747390496)      
-[user-stories-version-1](https://github.com/gelilaa/VoxBox/wiki/user-stories-version1)
+[user-stories-version-1](https://github.com/gelilaa/VoxBox/wiki/user-stories-version1)  
+[branching-model](https://github.com/gelilaa/VoxBox/issues/47#issue-771714295)
