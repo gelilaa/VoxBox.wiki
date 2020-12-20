@@ -16,6 +16,8 @@
 - Front-end Library:
    - [React](https://reactjs.org) 
    - [Context](https://www.digitalocean.com/community/tutorials/how-to-share-state-across-react-components-with-context)
+   - [React-Context](https://reactjs.org/docs/context.html#gatsby-focus-wrapper)
+   - [React-Hooks]()
 
 - Front-end UI Framework:
    - [Material UI](https://material-ui.com)
