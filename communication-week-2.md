@@ -27,7 +27,7 @@ We have selected issues for the first sprint and assigned them  a week-2 milesto
 
 # Deployment on Heroku
 
-we hare registered our app on Heroku and we are working on deployment.
+we have registered our app on Heroku and we are working on deployment.
 
 
 
