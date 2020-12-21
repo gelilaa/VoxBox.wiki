@@ -43,3 +43,11 @@ we have also came up with two new user-stories
 
 At this moment besides the Feed-back meeting on 16 Dec 2020, there is no planed meetings for the upcoming days 
 
+
+# Week-1-meeting-sunday-recap
+
+On this day we have discussed over the technical tools and ways that we are going to implement to start the project. Further, we have divided our user stories in to departments and we will be creating issues for each user story with department labels on them
+
+### conclusion 
+ 
+On tomorrow's meeting we will be assigning selected issues a milestone that will help us to start our first sprint.
