@@ -9,4 +9,5 @@
 [DbSchema](https://github.com/gelilaa/VoxBox/issues/8#issuecomment-747390496)      
 [user-stories-version-1](https://github.com/gelilaa/VoxBox/wiki/user-stories-version1)  
 [branching-model](https://github.com/gelilaa/VoxBox/issues/47#issue-771714295)        
-[Communication week-2](https://github.com/gelilaa/VoxBox/wiki/communication-week-2)          
+[Communication week-2](https://github.com/gelilaa/VoxBox/wiki/communication-week-2)  
+[Database connection](https://github.com/gelilaa/VoxBox/issues/66#issue-777612036)        
