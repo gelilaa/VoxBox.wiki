@@ -7,6 +7,11 @@ npm install
 
 ### Make .env file
 
+## API (Backend)
+To develop just the API separately from the frontend run:
+
+npm run dev-api
+
 ## Front-end
 Install frontend dependencies
 
