@@ -5,7 +5,13 @@ Install backend dependencies.
 
 npm install
 
-### Make .env file
+### Make .env file with
+
+DB_HOST=YOUR_IP_OR_DOMAIN
+DB_NAME=YOUR_DATABASE_NAME
+DB_USER=YOUR_DATABASE_USER
+DB_PASSWORD=YOUR_DATABASE_USER_PASSWORD
+JWT_SECRET=A_JWT_SECRET_A_RANDOM_STRING_OF_CHARACTERS
 
 ## API (Backend)
 To develop just the API separately from the frontend run:
