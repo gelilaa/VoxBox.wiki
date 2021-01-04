@@ -5,6 +5,21 @@ Install backend dependencies.
 
 npm install
 
+
+1. Install Mysql. windows linux
+2. Navigate MySQL client =>> for windows
+3. pass your password (you will create this password during installation)
+4. create database voxbox;
+5. check database schema=> show databases; more info
+6. use database voxbox;
+7. create.envfile in root where index.js is located
+place this in .env file=>
+DB_HOST=localhost
+DB_NAME=voxbox
+DB_USER=yourusername
+DB_PASSWORD=password
+JWT_SECRET=123456543212345654321234560987656789OPRTGDQSDFGHJKM
+
 ### Create .env file to the root with
 
 DB_HOST=YOUR_IP_OR_DOMAIN
