@@ -46,6 +46,7 @@ $ curl -o- -L https://yarnpkg.com/install.sh | bash
 In client folder
 $ yarn install --save
 $ yarn add cross-env
+$ yarn start
 
 Some of the dependencies for styling
 
