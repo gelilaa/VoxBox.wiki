@@ -12,6 +12,8 @@ To develop just the API separately from the frontend run:
 
 npm run dev-api
 
+## Database
+
 ## Front-end
 Install frontend dependencies
 
