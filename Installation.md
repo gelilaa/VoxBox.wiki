@@ -5,7 +5,7 @@ Install backend dependencies.
 
 npm install
 
-### Make .env file with
+### Create .env file to the root with
 
 DB_HOST=YOUR_IP_OR_DOMAIN
 DB_NAME=YOUR_DATABASE_NAME
