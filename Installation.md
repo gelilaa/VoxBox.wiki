@@ -19,11 +19,17 @@ To develop just the API separately from the frontend run:
 npm run dev-api
 
 ## Database
+install mysql
+install sequelize
 
 ## Front-end
 Install frontend dependencies
 
-yarn install
+In terminal -global
+$ curl -o- -L https://yarnpkg.com/install.sh | bash
+
+In client folder
+$ yarn install
 
 Some of the dependencies for styling
 
