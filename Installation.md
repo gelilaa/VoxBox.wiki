@@ -29,7 +29,8 @@ In terminal -global
 $ curl -o- -L https://yarnpkg.com/install.sh | bash
 
 In client folder
-$ yarn install
+$ yarn install --save
+$ yarn add cross-env
 
 Some of the dependencies for styling
 
