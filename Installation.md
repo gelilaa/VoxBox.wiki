@@ -50,11 +50,15 @@ In client folder
 
 Some of the dependencies for styling
 
-### Install these at root directory: 
+### Install these at root/client directory: 
 
 * $ npm i bootstrap
 * $ npm i bootstrap-icons
 * $ npm install react-icons --save 
+
+* $ npm install react-bootstrap-validation --save
+* $ npm install react-bootstrap-sweetalert --save
+* $ npm install --save prop-types
 
 Run: 
 * $ yarn add react-bootstrap bootstrap
