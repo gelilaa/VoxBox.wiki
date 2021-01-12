@@ -38,6 +38,8 @@ npm run dev-api
 * install sequelize
 
 ## Front-end
+Note: You’ll need to have Node >= 8.10 and npm >= 5.6 on your machine. for everything in client folder to work
+
 Install frontend dependencies
 
 In terminal -global
@@ -66,6 +68,9 @@ Run:
 You might also need to install or run:
 * sass/scc <insert command>
 * ...
+
+### Install these global
+npm install redux react-redux -g
 
 
 ### To develop just the frontend separately from the API run:
