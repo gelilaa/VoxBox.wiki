@@ -1,4 +1,5 @@
-[Reading-materials](https://github.com/gelilaa/VoxBox/wiki/Reading-materials)[Home](https://github.com/gelilaa/VoxBox/wiki)  
+[Home](https://github.com/gelilaa/VoxBox/wiki)  
+[Reading-materials](https://github.com/gelilaa/VoxBox/wiki/Reading-materials)
 [Communication Plan](https://github.com/gelilaa/VoxBox/wiki/Communication-Plan)  
 [Contributor Roles](https://github.com/gelilaa/VoxBox/wiki/Roles)       
 [User-stories](https://github.com/gelilaa/VoxBox/wiki/User-stories)        
