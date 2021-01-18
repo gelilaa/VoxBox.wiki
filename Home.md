@@ -6,3 +6,4 @@ The aim is to create easy and accessible website (app) for anyone that is in nee
 
 The goal of the platform is to have safe and reliable space for both sides to meet and help one another free of charge.
 
+[Read more....](https://gelilaa.github.io/VoxBox/docs/lp_index.html)
